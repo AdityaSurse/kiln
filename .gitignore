@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Model checkpoints & weights
+checkpoints/
+runs/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.gguf
+
+# Datasets & tokenized shards
+data/
+datasets/
+*.jsonl
+*.parquet
+*.npy
+*.npz
+*.tok
+*.bpe
+shards/
+
+# Experiment tracking
+wandb/
+mlruns/
+tensorboard/
+
+# Logs & local config
+*.log
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
